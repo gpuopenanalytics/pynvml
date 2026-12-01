@@ -2653,7 +2653,7 @@ class nvidia_smi:
  #                         jj+=1
 
                   except NVMLError as err:
-                      supportedClocks['Error'] = nvidia_smi.__handleError(err)
+                      supportedClocks = nvidia_smi.__handleError(err)
 
                   gpuResults['supported_clocks'] = supportedClocks if len(supportedClocks) > 0 else None
 
