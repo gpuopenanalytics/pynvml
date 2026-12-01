@@ -809,7 +809,7 @@ class nvidia_smi:
               [nvmlClocksThrottleReasonApplicationsClocksSetting, "clocks_throttle_reason_applications_clocks_setting"],
               [nvmlClocksThrottleReasonSwPowerCap,        "clocks_throttle_reason_sw_power_cap"],
               [nvmlClocksThrottleReasonHwSlowdown,        "clocks_throttle_reason_hw_slowdown"],
-              [nvmlClocksThrottleReasonUnknown,           "clocks_throttle_reason_unknown"]
+              [nvmlClocksThrottleReasonNone,              "clocks_throttle_reason_none"]
               ];
 
       strResult = ''
@@ -839,7 +839,7 @@ class nvidia_smi:
               [nvmlClocksThrottleReasonApplicationsClocksSetting, "clocks_throttle_reason_applications_clocks_setting"],
               [nvmlClocksThrottleReasonSwPowerCap,        "clocks_throttle_reason_sw_power_cap"],
               [nvmlClocksThrottleReasonHwSlowdown,        "clocks_throttle_reason_hw_slowdown"],
-              [nvmlClocksThrottleReasonUnknown,           "clocks_throttle_reason_unknown"]
+              [nvmlClocksThrottleReasonNone,              "clocks_throttle_reason_none"]
               ];
 
       clockThrottleReasons = {}
