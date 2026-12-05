@@ -48,4 +48,5 @@ exclude = [
     "notebooks",
     "docs",
     "tests",
+    "site-packages*",
 ]
